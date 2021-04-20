@@ -1,3 +1,5 @@
+The NISQA Corpus includes more than 14,000 speech samples with simulated (e.g. codecs, packet-loss, background noise) and live (e.g. mobile phone, Zoom, Skype, WhatsApp) conditions. Each file is labelled with subjective ratings of the overall quality and the quality dimensions Noisiness, Coloration, Discontinuity, and Loudness. In total, it contains more than 97,000 human ratings for each of the dimensions and the overall MOS.
+
 The NISQA Corpus contains two training, two validation and four test datasets:
 
 - [NISQA_TRAIN_SIM and NISQA_VAL_SIM](#nisqa_train_sim-and-nisqa_val_sim):

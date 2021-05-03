@@ -25,9 +25,7 @@ The datasets are provided under the original terms of the used source speech and
 If you use any of these datasets please cite following publication:  
 [G. Mittag, B. Naderi, A. Chehadi, and S. Möller “NISQA: A Deep CNN-Self-Attention Model for Multidimensional Speech Quality Prediction with Crowdsourced Datasets,” arXiv:2104.09494 [eess.AS], 2021.](https://arxiv.org/abs/2104.09494)
 
-Download: [NISQA_Corpus.zip](https://depositonce.tu-berlin.de/bitstream/11303/13012.5/9/NISQA_Corpus.zip)  
-
-Mirror: [NISQA_Corpus.zip](https://zenodo.org/record/4728081/files/NISQA_Corpus.zip)  
+NISQA_Corpus.zip: [Download](https://depositonce.tu-berlin.de/bitstream/11303/13012.5/9/NISQA_Corpus.zip) | [Mirror](https://zenodo.org/record/4728081/files/NISQA_Corpus.zip)  
 
 ------
 

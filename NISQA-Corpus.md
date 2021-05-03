@@ -27,6 +27,8 @@ If you use any of these datasets please cite following publication:
 
 Download: [NISQA_Corpus.zip](https://depositonce.tu-berlin.de/bitstream/11303/13012.5/9/NISQA_Corpus.zip)  
 
+Mirror: [NISQA_Corpus.zip](https://zenodo.org/record/4728081/files/NISQA_Corpus.zip)  
+
 ------
 
 ### NISQA_TRAIN_SIM and NISQA_VAL_SIM
